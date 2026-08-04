@@ -61,11 +61,11 @@ My domain experience includes backend engineering (APIs, relational databases), 
 | Education | B.Tech in Computer Science & Engineering (2022 — 2026) |
 | University | GITAM University, Hyderabad, Telangana |
 | CGPA | 7.61 |
-| Location | Bhainsa, Telangana, India |
+| Location | Hyderabad, Telangana, India |
 | Email | harishnampally2005@gmail.com |
 | LinkedIn | https://www.linkedin.com/in/nampally-harish-b23330200 |
 | GitHub | https://github.com/nampallyharish |
-| Current Status | Final-year B.Tech student; actively building AI & backend projects; open to internships/full-time roles |
+| Current Status | B.Tech Graduate; actively building AI & backend projects; open to internships/full-time roles |
 | Career Goal | Product-focused AI Engineer or Backend Engineer working on scalable ML-powered systems |
 | Specialization | Computer Vision, Backend Development, Data Analysis, ML Prototyping |
 | Languages Known | Python, C, SQL |
@@ -140,9 +140,6 @@ How I continuously improve myself
 
 ### Operating Systems
 ![Linux](https://img.shields.io/badge/-Linux-000000?logo=linux&style=for-the-badge) ![Windows](https://img.shields.io/badge/-Windows-0078D6?logo=windows&style=for-the-badge)
-
-### Cloud & Deployment
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&style=for-the-badge) ![Heroku](https://img.shields.io/badge/-Heroku-430098?logo=heroku&style=for-the-badge)
 
 ---
 
